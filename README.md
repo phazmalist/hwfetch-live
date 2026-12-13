@@ -79,7 +79,7 @@ Press <kbd>t</kbd> anywhere inside the TUI to open the theme menu. Navigating wi
 Build and install a native package using `makepkg`:
 
 ```bash
-git clone https://github.com/SkyComic-hash/hwfetch-live.git
+git clone [https://github.com/phazmalist/hwfetch-live.git](https://github.com/phazmalist/hwfetch-live.git)
 cd hwfetch-live
 make pkg
 ```
