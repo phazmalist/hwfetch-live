@@ -79,7 +79,7 @@
 Сборка полноценного Arch-пакета с интеграцией в систему через `makepkg`:
 
 ```bash
-git clone [https://github.com/phazmalist/hwfetch-live.git](https://github.com/phazmalist/hwfetch-live.git)
+git clone https://github.com/phazmalist/hwfetch-live.git
 cd hwfetch-live
 make pkg
 ```
